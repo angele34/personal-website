@@ -30,18 +30,6 @@ module.exports = {
         'nav': ['1.28rem', '1.4rem'],
       },
 
-      screens: {
-        'xxs': { max: '287px' },
-        'xs': { min: '288px', max: '409px' },
-        'sm': { min: '410px', max: '607px' },
-        'md': { min: '608px', max: '1021px' },
-
-        // Desktop
-        'lg': { min: '1022px', max: '1279px' },
-        'xl': { min: '1280px', max: '1535px' },
-        '2xl': { min: '1536px' },
-      },
-
       fontFamily: {
         helvetica: ['Helvetica', 'sans-serif'],
         inter: ['Inter', 'sans-serif'],

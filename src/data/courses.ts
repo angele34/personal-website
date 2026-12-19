@@ -4,8 +4,8 @@ export type Course = {
 };
 
 export type CourseYear = {
-  year: string; // e.g. "2024-2025"
-  groups: Course[][]; // each inner array is a row/group that shares one color; sizes can vary freely
+  year: string;
+  groups: Course[][];
 };
 
 export const courseHistory: CourseYear[] = [
@@ -67,6 +67,13 @@ export const courseHistory: CourseYear[] = [
         { code: 'ITSECUR', name: 'Introduction to Security' },
         { code: 'CSARCH2', name: 'Introduction to Computer Organization and Architecture 2' },
         { code: 'LBYARCH', name: 'Laboratory for Computer Organization and Architecture' },
+      ],
+
+      [
+        { code: 'STMETHD', name: 'ST Research Methods' },
+        { code: 'STINTSY', name: 'Advanced Intelligent Systems' },
+        { code: 'NLP1000', name: 'Introduction to Natural Language Processing' },
+        { code: 'NSCOM01', name: 'Network Application Protocols' },
       ],
     ]
     },
