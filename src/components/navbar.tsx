@@ -2,9 +2,9 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 // Icons
-import { IoCubeOutline } from "react-icons/io5";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { RxHamburgerMenu, RxCross2 } from "react-icons/rx";
 
@@ -17,12 +17,16 @@ export default function Navbar() {
 
   return (
     <nav className="relative z-20 w-full border-b border-[#2d2d2de9]">
-      <div className="flex items-center justify-between px-4 py-4 md:px-8 lg:px-16 xl:px-20">
-        <div className="flex items-center text-white font-medium text-nav">
-          <Link href="/" aria-label="Home">
-            <IoCubeOutline
-              size={30}
-              className="mr-2 cursor-pointer transition hover:text-green-light"
+      <div className="flex items-center justify-between px-4 py-4 md:px-8 lg:px-20 xl:px-20">
+        <div className="flex items-center text-white font-medium text-nav lg:ml-8">
+          <Link href="/" aria-label="Home" className="mr-2">
+            <Image
+              src="/favicon.ico"
+              alt="Koala logo"
+              width={32}
+              height={32}
+              className="transition duration-200 hover:scale-110"
+              unoptimized
             />
           </Link>
 
