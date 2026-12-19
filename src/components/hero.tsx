@@ -39,7 +39,7 @@ export default function Hero() {
       />
 
       {/* Content */}
-      <div className="relative z-10 py-16 sm:py-20 lg:pt-16 xl:pt-32">
+      <div className="relative z-10 py-12">
         <h1
           className="
             text-white
