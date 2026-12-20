@@ -10,7 +10,7 @@ export default function Footer() {
             font-inter
             tracking-wider
             text-content
-            text-[clamp(0.98rem,1vw,1rem)]
+            text-[clamp(0.75rem,0.6rem+0.4vw,1rem)]
             text-center
             leading-relaxed
           "
